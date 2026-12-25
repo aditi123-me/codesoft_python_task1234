@@ -1,0 +1,26 @@
+[
+    {
+        "title": "python",
+        "completed": true,
+        "priority": "High",
+        "due_date": "2026-12-14"
+    },
+    {
+        "title": "DSA",
+        "completed": false,
+        "priority": "Medium",
+        "due_date": "2026-12-31"
+    },
+    {
+        "title": "Hobbies",
+        "completed": false,
+        "priority": "Low",
+        "due_date": ""
+    },
+    {
+        "title": "College assignments",
+        "completed": true,
+        "priority": "High",
+        "due_date": "2026-12-15"
+    }
+]
